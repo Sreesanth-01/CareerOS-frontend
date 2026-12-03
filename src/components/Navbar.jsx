@@ -5,7 +5,7 @@ import AuthContext from '../context/AuthContext'
 const Navbar = () => {
   
   const {isAuthenticated,logout} = useContext(AuthContext);
-  console.log("Navbar authentication:", isAuthenticated);
+  // console.log("Navbar authentication:", isAuthenticated);
 
   return (
     <nav className='bg-black text-white shadow-md flex items-center justify-between'>

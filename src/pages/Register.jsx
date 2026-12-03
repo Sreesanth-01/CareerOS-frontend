@@ -62,13 +62,13 @@ const Register = () => {
     try{
       const response = await registerUser(form);
       toast.success("Registration successfull");
-      console.log("Registration successfull");
-      setForm({
-        userName:"",
-        email:"",
-        mobile:"",
-        password:""
-      });
+      // console.log("Registration successfull");
+      // setForm({
+      //   userName:"",
+      //   email:"",
+      //   mobile:"",
+      //   password:""
+      // });
     }
     catch(error){
       toast.error(error.response?.data?.message||"Registration failed. Please try again.")

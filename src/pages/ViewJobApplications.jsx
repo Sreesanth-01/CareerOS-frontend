@@ -30,13 +30,13 @@ const ViewJobApplications = () => {
     const fetchJobApplications = async() =>{
         try{
             const res = await getJobApplications();
-            console.log(res.data);
+            // console.log(res.data);
             setJobData(res.data);
-            console.log(Array.isArray(jobData));
-            console.log("Retreived jobs successfully");
+            // console.log(Array.isArray(jobData));
+            // console.log("Retreived jobs successfully");
         }
         catch(error){
-            console.log("Error: ",error);
+            console.error("Error: ",error);
         }
     }
 
@@ -50,10 +50,10 @@ const ViewJobApplications = () => {
             toast.success("Deleted Job Application successfully.");
             setSelectedJob(null);
             fetchJobApplications();
-            console.log(res);
+            // console.log(res);
         } catch (error) {
             toast.error("Couldn't delete application, Please try later");
-            console.log("Error: ",error);
+            console.error("Error: ",error);
         }
     }
 
