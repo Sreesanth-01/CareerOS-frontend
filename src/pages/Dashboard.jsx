@@ -94,7 +94,13 @@ const Dashboard = () => {
     const fetchJobApplications = async() =>{
         try{
             const res = await getJobApplications();
-            setJobList(res.data);
+            if(Array.isArray(res.data)){
+                setJobList(res.data);
+            }
+            else{
+                console.error("Expected an array but received:", res.data);
+                setJobList([]);
+            }
         }
         catch(error){
             console.log("Error: ",error);
