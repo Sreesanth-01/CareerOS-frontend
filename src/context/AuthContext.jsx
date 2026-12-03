@@ -1,4 +1,4 @@
-import React, { createContext, useState } from 'react'
+import React, { createContext, useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom';
 import { isTokenValid } from '../utils/auth';
 
@@ -20,7 +20,6 @@ export const AuthProvider = ({children}) => {
             logout();
         }
 
-        setLoading(false);
     }, []);
 
     const login = (token,email,name) =>{
